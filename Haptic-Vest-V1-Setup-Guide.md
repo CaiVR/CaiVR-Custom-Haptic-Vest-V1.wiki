@@ -1,4 +1,3 @@
-# Haptic Vest V1 Setup Guide:
 ### This here is a quick little written guide on how to set up your own V1 Haptic vest!
 **IMPORTANT!:**
 
