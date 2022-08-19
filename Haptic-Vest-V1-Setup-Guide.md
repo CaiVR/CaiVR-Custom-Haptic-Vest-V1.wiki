@@ -12,7 +12,7 @@
 
 **And if you're using my 3D Printed Designs:**
 * 64x 16mm length M2 screw (for motor assemblies)
-* 8x  
+* 8x 
 
 The 3D files for the cases and holders of all of these electronics can be found in the [Vest CAD](https://github.com/CaiVR/CaiVR-Custom-Haptic-Vest-V1/tree/main/Vest%20CAD) file in my repository for you to use and modify. (Though do note that you can fashion your own without the need of a 3D printer)
 
