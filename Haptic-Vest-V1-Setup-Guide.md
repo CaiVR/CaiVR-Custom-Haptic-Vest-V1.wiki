@@ -12,16 +12,17 @@
 
 **And if you're using my 3D Printed Designs:**
 * 64x 16mm length M2 screw (for motor assemblies)
-* 8x 
+* 8x 8mm length M2 screw (for PWM controllers and RasPi)
+* 84x M2 nuts (To thread screws into)
 
-The 3D files for the cases and holders of all of these electronics can be found in the [Vest CAD](https://github.com/CaiVR/CaiVR-Custom-Haptic-Vest-V1/tree/main/Vest%20CAD) file in my repository for you to use and modify. (Though do note that you can fashion your own without the need of a 3D printer)
+The 3D files for the cases and holders of all of these electronics can be found in the [Vest CAD](https://github.com/CaiVR/CaiVR-Custom-Haptic-Vest-V1/tree/main/Vest%20CAD) file in my repository for you to use and modify. (Though do note that you can fashion your own without the need of a 3D printer!)
 
 
 
 
 ## Step 1 : Vest Assembly
 ### WIP
-
+### *Skip this step if you're not using the provided designs.
 It is recommended to create your own vest webbing with 25mm wide bag straps & elastic. Though it is also possible to use a pre made vest and attach the haptic motors to it in the same 4x4 arrangement on each side.
 
 ## Step 2 : Wiring
