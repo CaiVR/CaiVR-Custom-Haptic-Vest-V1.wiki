@@ -11,9 +11,12 @@
 * Any kind of 5v Power supply (Battery bank, USB cable, etc...)
 
 **And if you're using my 3D Printed Designs:**
-* 64x 16mm length M2 screw (for motor assemblies)
-* 8x 8mm length M2 screw (for PWM controllers and RasPi)
+* 64x 16mm length M2 screw (2 for each motor assembly)
+* 8x 8mm length M2 screw (for PWM controllers)
+* 12x 6mm length M2 screw (for battery pack strap clamps and RasPi)
 * 84x M2 nuts (To thread screws into)
+
+*(or just use zip ties :P)*
 
 The 3D files for the cases and holders of all of these electronics can be found in the [Vest CAD](https://github.com/CaiVR/CaiVR-Custom-Haptic-Vest-V1/tree/main/Vest%20CAD) file in my repository for you to use and modify. (Though do note that you can fashion your own without the need of a 3D printer!)
 
@@ -23,6 +26,17 @@ The 3D files for the cases and holders of all of these electronics can be found 
 ## Step 1 : Vest Assembly
 ### WIP
 ### *Skip this step if you're not using the provided designs.
+***
+* Make your vest to your size & comfort
+* Motor Grid 16x16
+* Motor Module Assembly
+* Brains pack boards
+* Brains pack attachment to vest
+* Battery insert & Velcro strap
+
+### Attachment to vest
+![Brains Strap 1](https://user-images.githubusercontent.com/98002096/185726359-351a582b-ad58-461d-8c9e-08c21c74e4bd.png)
+
 It is recommended to create your own vest webbing with 25mm wide bag straps & elastic. Though it is also possible to use a pre made vest and attach the haptic motors to it in the same 4x4 arrangement on each side.
 
 ## Step 2 : Wiring
