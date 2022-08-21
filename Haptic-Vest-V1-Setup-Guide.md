@@ -1,7 +1,7 @@
 ### This here is a quick little written guide on how to set up your own V1 Haptic vest!
 **IMPORTANT!:**
 
-* This current Version of the haptic vest Utilising the Raspberry Pi Zero W, is a dead end hardware version which I do not plan on carrying forward into future Haptic Vest designs. Those future designs will be utilising much cheaper and easy to use microcontrollers instead. So if you are buying a Raspberry Pi Zero W specifically for this project (which are getting more and more expensive and hard to come by!), please be aware you will not be able to upgrade it to future versions.
+* This current Version of the haptic vest Utilising the Raspberry Pi Zero W, is a dead end hardware version which I do not plan on carrying forward into future Haptic Vest designs. Those future designs will be utilising much cheaper and easy to use microcontrollers instead. So if you are buying a Raspberry Pi Zero W specifically for this project (which are getting more and more expensive and hard to come by!), please be aware you will not be able to carry it forward to future versions.
 * This version only supports 32 haptic motors, spread 16 on the front and 16 on the back. Support for more custom configurations in future iterations is planned.
 
 ## Parts List:
@@ -33,20 +33,25 @@ It is recommended to create your own vest webbing to your shirt sizing and comfo
 * Motor layout (Front/Back)
 
 ### Assemble Motors
+![Motor Assembly](https://user-images.githubusercontent.com/98002096/185808921-1ca4087d-6243-4c68-a9a8-c158dfd3bd89.png)
 
 ### Attach Motors
 * Motor Grid 16x16
 
 ### Attach PWM controllers
-![PWM attach](https://user-images.githubusercontent.com/98002096/185768526-1f026767-24b8-471b-96b6-0c3af718bc69.png)
+![PWM attach](https://user-images.githubusercontent.com/98002096/185802908-f41a4c5c-c88d-4744-ab89-a73ecf3066ab.png)
+
 
 ### Attach Raspberry Pi Zero W
-![Raspi attach](https://user-images.githubusercontent.com/98002096/185771420-b8d2b81d-7746-4663-8873-d15f95962ad3.png)
+![Raspi attach](https://user-images.githubusercontent.com/98002096/185802912-e34a6c8b-30ae-4e96-8bc7-571f3312d9b0.png)
+
 
 ### Attach to vest
-![Brains Strap 1](https://user-images.githubusercontent.com/98002096/185726359-351a582b-ad58-461d-8c9e-08c21c74e4bd.png)
-* Brains pack attachment to vest
-* Battery insert & Velcro strap
+![Brains Strap](https://user-images.githubusercontent.com/98002096/185802900-a1452d3d-e863-406d-ba7e-a56691dab211.png)
+
+![Battery insert](https://user-images.githubusercontent.com/98002096/185802905-8b3ac964-35a5-427f-bc8f-802e28ae8af0.png)
+
+
 
 ## Step 2 : Wiring
 
