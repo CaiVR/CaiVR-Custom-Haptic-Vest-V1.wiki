@@ -25,19 +25,27 @@ The 3D files for the cases and holders of all of these electronics can be found 
 
 ## Step 1 : Vest Assembly
 ### WIP
-### *Skip this step if you're not using the provided designs.
-***
-* Make your vest to your size & comfort
+*Skip this step if you're not using the provided designs.
+
+### Vest Layout
+It is recommended to create your own vest webbing to your shirt sizing and comfort, using 25mm width bag straps, elastic, and buckles. Though it is also possible to use a pre made vest and attach the haptic motors to it in the same 4x4 arrangement on each side.
+
+* Motor layout (Front/Back)
+
+### Assemble Motors
+
+### Attach Motors
 * Motor Grid 16x16
-* Motor Module Assembly
-* Brains pack boards
+
+### Attach PWM controllers
+![PWM attach](https://user-images.githubusercontent.com/98002096/185768526-1f026767-24b8-471b-96b6-0c3af718bc69.png)
+
+### Attach Raspberry Pi Zero W
+
+### Attach to vest
+![Brains Strap 1](https://user-images.githubusercontent.com/98002096/185726359-351a582b-ad58-461d-8c9e-08c21c74e4bd.png)
 * Brains pack attachment to vest
 * Battery insert & Velcro strap
-
-### Attachment to vest
-![Brains Strap 1](https://user-images.githubusercontent.com/98002096/185726359-351a582b-ad58-461d-8c9e-08c21c74e4bd.png)
-
-It is recommended to create your own vest webbing with 25mm wide bag straps & elastic. Though it is also possible to use a pre made vest and attach the haptic motors to it in the same 4x4 arrangement on each side.
 
 ## Step 2 : Wiring
 
