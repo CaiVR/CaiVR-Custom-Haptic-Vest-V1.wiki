@@ -41,6 +41,7 @@ It is recommended to create your own vest webbing to your shirt sizing and comfo
 ![PWM attach](https://user-images.githubusercontent.com/98002096/185768526-1f026767-24b8-471b-96b6-0c3af718bc69.png)
 
 ### Attach Raspberry Pi Zero W
+![Raspi attach](https://user-images.githubusercontent.com/98002096/185771420-b8d2b81d-7746-4663-8873-d15f95962ad3.png)
 
 ### Attach to vest
 ![Brains Strap 1](https://user-images.githubusercontent.com/98002096/185726359-351a582b-ad58-461d-8c9e-08c21c74e4bd.png)
